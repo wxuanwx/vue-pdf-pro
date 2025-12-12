@@ -8,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 // 所有需要外部化的依赖（非核心，用户需自行安装的）
 const externalDependencies = [
- 
+ 'pdfjs-dist'
 ]
 
 export default defineConfig(({ mode }) => {
@@ -43,7 +43,7 @@ export default defineConfig(({ mode }) => {
       sourcemap: false, // 生产环境不生成 sourcemap（减小体积）
       lib: {
         entry: path.resolve(__dirname, 'package/index.ts'), // 组件入口
-        name: 'VueMarkdownPro', // UMD 全局变量名
+        name: 'VuePDFPro', // UMD 全局变量名
         fileName: (format) => `index.${format}.js`,
         formats: ['es', 'umd'] // 只生成两种核心格式（足够兼容）
       },

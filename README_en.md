@@ -1,13 +1,13 @@
-# npm-plugin-template
+# vue-pdf-pro
 
 说明
 
 ## Installation
 
 ```bash
-    npm i npm-plugin-template
-    pnpm i npm-plugin-template
-    yarn add npm-plugin-template
+    npm i vue-pdf-pro
+    pnpm i vue-pdf-pro
+    yarn add vue-pdf-pro
 ```
 
 ## Usage

@@ -1,3 +1,3 @@
-import Test from './test/index'
+import PdfPlugin from './pdf/index'
 
-export default Test
+export default { PdfPlugin }
