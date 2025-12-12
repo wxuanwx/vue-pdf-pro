@@ -1,27 +1,19 @@
-# vue-tiptap-mermaid
+# npm-plugin-template
 
-vue3移动端富文本编辑器
+插件说明
 
-[English](https://github.com/wxuanwx/vue-tiptap-mermaid/blob/master/README_en.md)
+[English](https://github.com/wxuanwx/npm-plugin-template/blob/master/README_en.md)
 
 ## 安装
-    此插件需要搭配 @tiptap/pm 和@tiptap/vue-3 一起使用, 请先安装它们.
-    npm i vue-tiptap-mermaid
-    pnpm i vue-tiptap-mermaid
-    yarn add vue-tiptap-mermaid
+    npm i npm-plugin-template
+    pnpm i npm-plugin-template
+    yarn add npm-plugin-template
 
 ## 使用
 
 ```
 // index.vue
 <script setup lang="ts">
-  import { Editor, EditorContent } from '@tiptap/vue-3'
-  import MarkdownMermaid from 'vue-tiptap-mermaid'
-  new Editor({
-    extensions: [
-      ...
-      MarkdownMermaid
-    ]
-  })
+  
 </script>
 ```

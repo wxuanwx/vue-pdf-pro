@@ -1,14 +1,13 @@
-# vue-tiptap-mermaid
+# npm-plugin-template
 
-Vue3 Mobile Rich Text Editor
+说明
 
 ## Installation
 
 ```bash
-    This plugin needs to be used together with @ tiptap/pm and @ tiptap/vue-3. Please install them first.
-    npm i vue-tiptap-mermaid
-    pnpm i vue-tiptap-mermaid
-    yarn add vue-tiptap-mermaid
+    npm i npm-plugin-template
+    pnpm i npm-plugin-template
+    yarn add npm-plugin-template
 ```
 
 ## Usage
@@ -16,13 +15,6 @@ Vue3 Mobile Rich Text Editor
 ```
 // index.vue
 <script setup lang="ts">
-  import { Editor, EditorContent } from '@tiptap/vue-3'
-  import MarkdownMermaid from 'vue-tiptap-mermaid'
-  new Editor({
-    extensions: [
-      ...
-      MarkdownMermaid
-    ]
-  })
+  
 </script>
 ```
