@@ -1,3 +1,1 @@
-import PdfPlugin from './pdf/index'
-
-export default { PdfPlugin }
+export * from './pdf'

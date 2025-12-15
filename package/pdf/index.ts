@@ -1,5 +1,5 @@
 import type { Plugin } from 'vue'
-import VuePDF from './components/VuePDF.vue'
+import {  VuePDF } from './components'
 
 export const VuePDFPlugin: Plugin = {
   install(Vue) {

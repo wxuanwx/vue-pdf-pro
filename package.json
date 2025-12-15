@@ -1,6 +1,6 @@
 {
   "name": "vue-pdf-pro",
-  "version": "0.0.1",
+  "version": "0.0.17",
   "type": "module",
   "description": "vue项目pdf插件库",
   "main": "lib/index.umd.js",
@@ -33,19 +33,13 @@
     "eslint-plugin-vue": "^9.17.0",
     "npm-run-all2": "^6.1.2",
     "path": "^0.12.7",
-    "pdfjs-dist": "^5.4.449",
     "prettier": "^3.0.3",
     "sass": "^1.72.0",
     "typescript": "~5.4.0",
     "vite": "^5.1.6",
     "vite-plugin-dts": "^3.7.0",
     "vite-plugin-vue-devtools": "^7.0.18",
-    "vue": "^3.4.21",
     "vue-tsc": "^2.0.6"
-  },
-  "peerDependencies": {
-    "pdfjs-dist": "^5.4.296",
-    "vue": "^3.2.33"
   },
   "directories": {
     "lib": "lib"
@@ -61,5 +55,10 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/wxuanwx"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.449",
+    "vue": "^3.5.25",
+    "vue-pdf-pro": "^0.0.17"
   }
 }

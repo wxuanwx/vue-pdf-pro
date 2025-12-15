@@ -6,11 +6,6 @@ import { fileURLToPath } from 'url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
-// 所有需要外部化的依赖（非核心，用户需自行安装的）
-const externalDependencies = [
- 'pdfjs-dist'
-]
-
 export default defineConfig(({ mode }) => {
   // const isBuild = command === 'build';
   const isProd = mode === 'production'
@@ -48,17 +43,18 @@ export default defineConfig(({ mode }) => {
         formats: ['es', 'umd'] // 只生成两种核心格式（足够兼容）
       },
       rollupOptions: {
-        // 核心：外部化所有依赖，不打包进产物
-        external: externalDependencies,
+        external: ['vue', 'pdfjs-dist'],
         output: {
-          // UMD 格式下，映射依赖到全局变量（确保用户使用时能找到依赖）
-          // globals: {
-          //   vue: 'Vue'
-          // },
-          // 生产环境：移除注释和调试代码
+          globals: {
+            'vue': 'vue',
+            'pdfjs-dist': 'PDFJS',
+          },
           comments: false,
-          // 优化：启用 Tree Shaking
-          exports: 'named' // 明确导出名称，方便摇树
+          exports: 'named',
+          // paths: {
+          //   vue: 'https://cdn.jsdelivr.net/npm/vue@3/dist/vue.runtime.esm-browser.prod.js',
+          //   'pdfjs-dist': 'https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.449/build/pdf.mjs'
+          // }
         }
       },
       // 样式优化：压缩 CSS，提取单独文件
@@ -68,6 +64,9 @@ export default defineConfig(({ mode }) => {
     // 开发环境优化：避免不必要的转译
     esbuild: {
       drop: isProd ? ['console', 'debugger'] : [] // 生产环境移除 console 和 debugger
-    }
+    },
+    // define: {
+    //   'process.env.NODE_ENV': JSON.stringify('production')
+    // }
   }
 })
