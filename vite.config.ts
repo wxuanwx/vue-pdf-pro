@@ -43,11 +43,12 @@ export default defineConfig(({ mode }) => {
         formats: ['es', 'umd'] // 只生成两种核心格式（足够兼容）
       },
       rollupOptions: {
-        external: ['vue', 'pdfjs-dist'],
+        // , 'pdfjs-dist'
+        external: ['vue'],
         output: {
           globals: {
             'vue': 'vue',
-            'pdfjs-dist': 'PDFJS',
+            // 'pdfjs-dist': 'pdfjsLib',
           },
           comments: false,
           exports: 'named',

@@ -1,6 +1,6 @@
 {
   "name": "vue-pdf-pro",
-  "version": "0.0.17",
+  "version": "0.0.19",
   "type": "module",
   "description": "vue项目pdf插件库",
   "main": "lib/index.umd.js",
